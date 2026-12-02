@@ -148,7 +148,7 @@ def programmi_senato():
     items = []
     for n in range(1, 9):
         link = f'https://senato-live.morescreens.com/SENATO_1_{n:03d}/playlist.m3u8'
-        li = xbmcgui.ListItem(f'Senato - Canale {n}', offscreen=True)
+        li = xbmcgui.ListItem(G.LANGUAGE(32006).format(n), offscreen=True)
         li.setArt({'thumb': thumb, 'fanart': G.FANART_PATH})
         li.setInfo('video', {})
         li.setProperty('isPlayable', 'true')
